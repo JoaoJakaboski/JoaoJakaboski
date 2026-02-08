@@ -19,8 +19,6 @@ Here are some ideas to get you started:
 💻 Backend | JavaScript | C# | APIs  
 🌱 Atualmente estudando: Node.js, .NET e melhores práticas de software  
 
-[![Linguagens Mais Usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=JoaoJakaboski&layout=compact&theme=radical&langs_count=6&locale=pt-br)](https://github.com/anuraghazra/github-readme-stats)
-
 ---
 
 ## 🚀 Destaques
